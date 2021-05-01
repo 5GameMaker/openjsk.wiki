@@ -21,13 +21,10 @@ bot.loadPlugin(new DefaultHandler(bot));
 bot.login('token');
 ```
 
-Classes:
-WIP
+[Classes](https://github.com/5GameMaker/openjsk/wiki/Classes)
 
-Interfaces:
-WIP
+[Interfaces](https://github.com/5GameMaker/openjsk/wiki/Interfaces)
 
-Plugins:
-not expected to finish
+[Plugins](https://github.com/5GameMaker/openjsk/wiki/Plugins)
 
 P. s. never question the name of this project, idk what i was thinking when i named it like that
