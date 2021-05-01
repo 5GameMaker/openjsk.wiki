@@ -1,10 +1,10 @@
 OpenJSK class list
 
-Bot
-Plguin
-> Module
-> PrefixManager
-> CommandHandler
-Behavour
-Command
-Context
+* Bot
+* Plguin
+* Module
+* * PrefixManager
+* * CommandHandler
+* Behavour
+* Command
+* Context
