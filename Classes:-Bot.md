@@ -30,7 +30,7 @@ new Bot({
 });
 ```
 
-* Sequelize? db
+* Sequelize db
 > Bot's ORM instance (should not be shared between several bots)
 ```typescript
 bot.db = new Sequelize("sqlite::memory:");
