@@ -1,0 +1,1 @@
+[here](https://github.com/5GameMaker/openjsk/wiki)
