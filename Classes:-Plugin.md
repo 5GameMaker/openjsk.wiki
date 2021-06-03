@@ -48,7 +48,7 @@ export class MyCoolPlugin extends Plugin {
 
 # Fields
 
-* [Bot](https://github.com/5GameMaker/openjsk/wiki/Classes%3A-Bot)) parent
+* [Bot](https://github.com/5GameMaker/openjsk/wiki/Classes%3A-Bot) parent
 > Bot plugin has been created for
 ```typescript
 const plugin = new MyCoolPlugin(bot); // sets Plugin.parent
