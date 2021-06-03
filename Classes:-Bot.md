@@ -1,6 +1,6 @@
 # class Bot extends Client
 > /Bot.ts
-
+A vanilla discord.js [Client](https://discord.js.org/#/docs/main/stable/class/Client) class extension
 ```typescript
 import { Bot, BotOptions } from 'openjsk';
 const bot = new Bot({} as BotOptions);
